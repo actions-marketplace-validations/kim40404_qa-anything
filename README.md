@@ -23,11 +23,11 @@ npx qa-anything http://localhost:3000
 </div>
 
 <p align="center">
-  <a href="./docs/media/qa-anything-motion.mp4">
-    <img src="./docs/media/qa-anything-motion.gif" alt="qa-anything — Autonomous Web Fuzzing & Playwright Test Synthesis Walkthrough" width="100%" />
+  <a href="https://kimsang-agent-suite.vercel.app/#qa-anything">
+    <img src="./docs/media/qa-anything-motion.gif" alt="qa-anything — Architectural Launch Walkthrough" width="100%" />
   </a>
   <br/>
-  <sub>▶ Autonomous crawling, form fuzzing, XSS detection & Playwright regression synthesis walkthrough — <a href="./docs/media/qa-anything-motion.mp4">watch full HD MP4</a></sub>
+  <sub>🔊 <strong>Watch 1080p HD Launch Film with Voiceover &amp; Sound Effects:</strong> <a href="https://kimsang-agent-suite.vercel.app/#qa-anything">Play in Browser (Live Showcase)</a> · <a href="./docs/media/qa-anything-motion.mp4">Download MP4</a></sub>
 </p>
 
 ```text
@@ -561,6 +561,13 @@ npm test
 - [ ] **Full WCAG 2.2 AA Engine** — Optional `@axe-core/playwright` integration for deep contrast, ARIA state, and focus-order rules.
 - [ ] **Automated Bug Replay Video** — Render timestamped video walkthroughs of every critical bug reproduction trace.
 - [ ] **Baseline Visual Regression Diffing** — Compare screenshots across commits to surface unintended layout shifts alongside functional bugs.
+
+---
+
+## Author & Commercial Integration
+
+Built and maintained by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308)).  
+Available for **remote Applied AI / Agent Infrastructure engineering roles** and **custom MCP, agent-security, and QA automation sprints** — reach out at [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com).
 
 ---
 

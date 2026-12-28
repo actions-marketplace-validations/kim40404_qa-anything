@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { createServer } from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { spawn, spawnSync } from 'node:child_process';
@@ -84,6 +85,26 @@ test('finds every planted bug, and nothing on the fixed site; generated tests fa
   } finally {
     buggy.s.close();
     fixed.s.close();
+  }
+});
+
+test('overflow details identify the widest page element on desktop and mobile', { skip: !chromium && 'playwright not installed' }, async () => {
+  const server = createServer((req, res) => {
+    res.writeHead(200, { 'content-type': 'text/html' });
+    res.end(req.url === '/'
+      ? '<a href="/mobile">Mobile</a><div style="width:1300px">Wide</div>' +
+        '<div id="plans:annual" style="width:1400px">Widest</div>' +
+        '<div style="overflow:auto"><div style="width:1800px">Contained</div></div>'
+      : '<main id="plans"><div>First</div><div style="width:500px">Second</div></main>');
+  });
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  try {
+    const url = 'http://127.0.0.1:' + server.address().port + '/';
+    const { bugs } = await runQa(url, { chromium, outDir: tmp(), mutations: false });
+    assert.match(bugs.find((b) => b.type === 'layout-overflow').detail, /#plans\\:annual/);
+    assert.match(bugs.find((b) => b.type === 'mobile-overflow').detail, /#plans > div:nth-child\(2\)/);
+  } finally {
+    server.close();
   }
 });
 

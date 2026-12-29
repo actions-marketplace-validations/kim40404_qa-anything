@@ -132,7 +132,7 @@ npx qa-anything
 Gate pull requests automatically with the official composite GitHub Action:
 
 ```yaml
-- uses: kim40404/qa-anything@v0.1.2
+- uses: kim40404/qa-anything@v0.1.3
   with:
     url: http://127.0.0.1:3000
 ```

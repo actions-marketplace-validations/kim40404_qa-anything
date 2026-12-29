@@ -201,7 +201,7 @@ export function buildSarif(report: QaReport, reportDir: string | null = null): R
         tool: {
           driver: {
             name: 'qa-anything',
-            version: '0.1.2',
+            version: '0.1.3',
             informationUri: 'https://github.com/kim40404/qa-anything',
             rules: [...rulesById.values()],
           },

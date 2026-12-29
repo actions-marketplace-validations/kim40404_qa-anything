@@ -347,7 +347,7 @@ export async function startMcpServer(opts: McpServerOptions = {}): Promise<void>
             },
             serverInfo: {
               name: 'qa-anything',
-              version: '0.1.2',
+              version: '0.1.3',
             },
           },
         });

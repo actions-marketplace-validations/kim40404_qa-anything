@@ -218,7 +218,7 @@ test('qa-anything mcp stdio JSON-RPC 2.0 server (initialize, notifications/initi
     assert.equal(responses[0].id, 1);
     assert.equal(responses[0].result.protocolVersion, '2024-11-05');
     assert.equal(responses[0].result.serverInfo.name, 'qa-anything');
-    assert.equal(responses[0].result.serverInfo.version, '0.1.2');
+    assert.equal(responses[0].result.serverInfo.version, '0.1.3');
     assert.ok(responses[0].result.capabilities.tools);
 
     // 2. ping

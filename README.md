@@ -9,6 +9,7 @@ Point it at any local dev server or staging URL. It crawls every reachable route
 [![CI](https://github.com/kim40404/qa-anything/actions/workflows/ci.yml/badge.svg)](https://github.com/kim40404/qa-anything/actions/workflows/ci.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/kim40404/qa-anything/badge)](https://scorecard.dev/viewer/?uri=github.com/kim40404/qa-anything)
 [![npm version](https://img.shields.io/npm/v/qa-anything?color=cb3837&logo=npm)](https://www.npmjs.com/package/qa-anything)
+[![qa-anything MCP server](https://glama.ai/mcp/servers/kim40404/qa-anything/badges/score.svg)](https://glama.ai/mcp/servers/kim40404/qa-anything)
 [![Live Showcase](https://img.shields.io/badge/live%20demo-vercel-000000?logo=vercel)](https://kimsang-agent-suite.vercel.app/#qa-anything)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8%20(strict)-3178C6?logo=typescript&logoColor=white)](./tsconfig.json)
 [![Engine: Playwright](https://img.shields.io/badge/Engine-Playwright%20Chromium-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev)
@@ -561,6 +562,15 @@ npm test
 - [ ] **Full WCAG 2.2 AA Engine** — Optional `@axe-core/playwright` integration for deep contrast, ARIA state, and focus-order rules.
 - [ ] **Automated Bug Replay Video** — Render timestamped video walkthroughs of every critical bug reproduction trace.
 - [ ] **Baseline Visual Regression Diffing** — Compare screenshots across commits to surface unintended layout shifts alongside functional bugs.
+
+---
+
+## Try it on Glama
+
+The `qa-anything` MCP server is listed on [Glama](https://glama.ai/mcp/servers/kim40404/qa-anything), where you can:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything
 
 ---
 

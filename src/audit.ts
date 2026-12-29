@@ -190,6 +190,43 @@ export function pageAudit(): PageAuditResult {
   };
 }
 
+/** Runs in the page only after horizontal overflow is detected. */
+export function widestOverflowSelector(): string | null {
+  const rtl = getComputedStyle(document.documentElement).direction === 'rtl';
+  let widest: Element | null = null;
+  let width = 0;
+  candidates: for (const el of document.querySelectorAll('body, body *')) {
+    const rect = el.getBoundingClientRect();
+    if (rect.width <= width || (rtl ? rect.left >= -1 : rect.right <= window.innerWidth + 1)) continue;
+
+    // A fixed overlay or content inside a local scroller doesn't widen the page.
+    for (let node: Element | null = el; node && node !== document.documentElement; node = node.parentElement) {
+      const style = getComputedStyle(node);
+      if (style.position === 'fixed') continue candidates;
+      if (node !== el && node !== document.body && style.overflowX !== 'visible') continue candidates;
+    }
+    widest = el;
+    width = rect.width;
+  }
+  if (!widest) return null;
+
+  const parts: string[] = [];
+  for (let el: Element | null = widest; el; el = el.parentElement) {
+    const id = el.id && '#' + CSS.escape(el.id);
+    if (id && document.querySelectorAll(id).length === 1) {
+      parts.unshift(id);
+      break;
+    }
+    if (el === document.body) {
+      parts.unshift('body');
+      break;
+    }
+    const index = Array.prototype.indexOf.call(el.parentElement!.children, el) + 1;
+    parts.unshift(`${CSS.escape(el.localName)}:nth-child(${index})`);
+  }
+  return parts.join(' > ');
+}
+
 /**
  * Evaluate the static DOM, accessibility, layout, and SEO audit on a live Playwright Page.
  */

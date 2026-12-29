@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { BrowserType, Frame, Page } from 'playwright';
-import { pageAudit, ERROR_TEXT, type AuditedFormField, type PageAuditResult } from './audit.js';
+import { pageAudit, widestOverflowSelector, ERROR_TEXT, type AuditedFormField, type PageAuditResult } from './audit.js';
 
 export type BugSeverity = 'critical' | 'high' | 'medium' | 'low';
 
@@ -295,6 +295,11 @@ function watch(page: Page, origin: string) {
 
 async function settle(page: Page, ms = 2500): Promise<void> {
   await page.waitForLoadState('networkidle', { timeout: ms }).catch(() => {});
+}
+
+async function overflowDetail(page: Page, scrollWidth: number, viewport: number): Promise<string> {
+  const selector = await page.evaluate(widestOverflowSelector).catch(() => null);
+  return `scrollWidth ${scrollWidth} > ${viewport}` + (selector ? ` — widest overflowing element: ${selector}` : '');
 }
 
 interface QueueEntry {
@@ -616,7 +621,7 @@ export async function runQa(startUrl: string, opts: QaOptions = {}): Promise<QaR
             type: 'layout-overflow',
             title: `Page is wider than the desktop window (${a.scrollWidth}px)`,
             page: url,
-            detail: `scrollWidth ${a.scrollWidth} > 1280`,
+            detail: await overflowDetail(page, a.scrollWidth, 1280),
             steps: [`Open ${url} at 1280px wide`],
             evidence,
             test: { kind: 'no-overflow', url, width: 1280 },
@@ -651,7 +656,7 @@ export async function runQa(startUrl: string, opts: QaOptions = {}): Promise<QaR
             type: 'mobile-overflow',
             title: `Horizontal scroll on mobile (${m.w}px wide at 390px)`,
             page: url,
-            detail: `scrollWidth ${m.w} > 390`,
+            detail: await overflowDetail(page, m.w, 390),
             steps: [`Open ${url} on a phone (390×844)`, 'Swipe left: the page scrolls sideways'],
             evidence: ev2,
             test: { kind: 'no-overflow', url, width: 390 },

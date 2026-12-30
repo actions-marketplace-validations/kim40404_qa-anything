@@ -565,19 +565,23 @@ npm test
 
 ---
 
-## Try it on Glama
+## Zero-Install Remote HTTP MCP, Cloud Playwright Actor & API
 
-The `qa-anything` MCP server is listed on [Glama](https://glama.ai/mcp/servers/kim40404/qa-anything), where you can:
+Run web QA audits and synthesize Playwright regression specs in the cloud without installing Chromium locally:
 
-- browse the server's tools and check its quality score
-- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything
+- **Serverless Cloud Playwright Actor:** [Apify Store — QA-Anything Playwright Auditor](https://apify.com/kimsangsilalahi/qa-anything-playwright-auditor)
+- **Zero-Install Remote Streamable HTTP MCP URL:** `https://kimsang-agent-suite.vercel.app/api/mcp/qa-anything`
+- **Hosted Cloud REST API (Free / Pro SLA):** [RapidAPI Hub — AI Agent Security Firewall & QA Suite](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite)
+- **Glama Online Inspector:** [glama.ai/mcp/servers/kim40404/qa-anything](https://glama.ai/mcp/servers/kim40404/qa-anything) · **Official Anthropic MCP Registry:** `io.github.kim40404/qa-anything`
 
 ---
 
-## Author & Commercial Integration
+## 48-Hour Done-For-You QA Sprints, Enterprise Pack & Sponsorship
 
-Built and maintained by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308)).  
-Available for **remote Applied AI / Agent Infrastructure engineering roles** and **custom MCP, agent-security, and QA automation sprints** — reach out at [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com).
+- 🧪 **[48-Hour Autonomous Web QA & Playwright Regression Sprint ($99 Fixed-Scope PR)](https://ko-fi.com/c/78023106f9)** — Get a full adversarial Chromium crawl of your staging/production web app, XSS/accessibility/390px-mobile/HTTP-500 defect audit, SARIF 2.1.0 security report, and a green `@playwright/test` CI suite delivered as a ready-to-merge GitHub Pull Request *(IDR / DANA checkout also at [kimsang-agent-suite.vercel.app/#pro-checkout](https://kimsang-agent-suite.vercel.app/#pro-checkout))*.
+- 📦 **[Enterprise AI Agent Firewall & CI DevSecOps Pack ($19 Instant ZIP)](https://ko-fi.com/s/82815aa626)** · 🔌 **[Custom Website-to-MCP Build ($149)](https://ko-fi.com/kimsangsilalahi/commissions?commissionAlias=e1bbfb4625)**
+- ❤️ **Support Open-Source Development:** [Sponsor on Ko-fi (0% platform fee, PayPal/Card)](https://ko-fi.com/kimsangsilalahi)
+- 👨‍💻 **Author & Remote Roles:** Built by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)).
 
 ---
 

@@ -17,6 +17,8 @@ Point it at any local dev server or staging URL. It crawls every reachable route
 [![Regression Tests](https://img.shields.io/badge/Regression%20Tests-Auto--Generated-7C3AED)](#generated-test-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
+**[⚡ Scan Any Website Live (Free)](https://kimsang-agent-suite.vercel.app/#live-auditor)** · **[🔌 1-Click Zero-Install HTTP MCP](https://kimsang-agent-suite.vercel.app/#mcp-quickstart)** · **[☁️ Run Playwright Actor on Apify](https://apify.com/kimsangsilalahi/qa-anything-playwright-auditor)** · **[🧪 Book 48h Web QA Sprint ($99)](https://ko-fi.com/c/78023106f9)**
+
 ```bash
 npx qa-anything http://localhost:3000
 ```

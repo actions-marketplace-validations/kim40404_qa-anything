@@ -576,7 +576,7 @@ npm test
 | **Done-For-You Engineering** | Startups & production engineering teams | Custom authenticated E2E regression suites, **[Custom MCP + AgentWall Guardrails ($750)](https://contra.com/s/UOQPPc6r-custom-mcp-server-and-sub-millisecond-agent-security-guardrail)**, **[AI Search & GEO Audit ($200)](https://contra.com/s/YPvZeYvv-ai-search-and-geo-audit-llmstxt-json-ld-and-citation-score)**, or **[48h Web QA PR Sprint ($99)](https://ko-fi.com/c/78023106f9)**. | [Book on Contra](https://contra.com/kimsang_silalahi_akl5uz44/services) |
 
 - **Zero-Install Remote Streamable HTTP MCP URL:** `https://kimsang-agent-suite.vercel.app/api/mcp/qa-anything`
-- **Turnkey Multi-Platform AI Content Factory (Private Source Bundle):** [Content OS — 1 Idea → 10 Platforms + 60fps Motion Studio (Rp 500K)](https://kimsang-silalahi.myr.id/catalog/content-os-pabrik-konten-ai-otomatis-1-ide-10-platform-mesin-video-motion-60fps)
+- **Turnkey Multi-Platform AI Content Factory (Private Source Bundle):** [Gumroad ($39 USD)](https://silalahi77.gumroad.com/l/content-os) · [Mayar.id (Rp 500K IDR)](https://kimsang-silalahi.myr.id/catalog/content-os-pabrik-konten-ai-otomatis-1-ide-10-platform-mesin-video-motion-60fps)
 - **Glama Online Inspector:** [glama.ai/mcp/servers/kim40404/qa-anything](https://glama.ai/mcp/servers/kim40404/qa-anything) · **Official Anthropic MCP Registry:** `io.github.kim40404/qa-anything`
 - 👨‍💻 **Author:** Built by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [Contra](https://contra.com/kimsang_silalahi_akl5uz44) · [YouTube](https://www.youtube.com/@Kimsang_Silalahi) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)).
 

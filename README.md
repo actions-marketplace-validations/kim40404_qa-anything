@@ -567,23 +567,18 @@ npm test
 
 ---
 
-## Zero-Install Remote HTTP MCP, Cloud Playwright Actor & API
+## Open-Core Editions: Free Local CLI vs. Managed Cloud & Done-For-You QA
 
-Run web QA audits and synthesize Playwright regression specs in the cloud without installing Chromium locally:
+| Edition | Who It's For | Capabilities Included | Get Started |
+| :--- | :--- | :--- | :--- |
+| **Community CLI (`MIT`, Free)** | Developers testing locally | Manual single-run terminal CLI & `stdio` MCP; requires local Node + ~400 MB Playwright Chromium install & self-managed compute. | `npx qa-anything <url>` |
+| **Managed Cloud Actor & API** | QA teams, CI/CD & Zapier/Make/n8n | **Zero Chromium install**, dedicated cloud browser RAM, scheduled daily regression monitoring, persistent cloud dataset/screenshot storage, webhooks & REST SLA. | [Apify Cloud Actor](https://apify.com/kimsangsilalahi/qa-anything-playwright-auditor) · [RapidAPI ($0–$49/mo)](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite) |
+| **Done-For-You Engineering** | Startups & production engineering teams | Custom authenticated E2E regression suites, **[Custom MCP + AgentWall Guardrails ($750)](https://contra.com/s/UOQPPc6r-custom-mcp-server-and-sub-millisecond-agent-security-guardrail)**, **[AI Search & GEO Audit ($200)](https://contra.com/s/YPvZeYvv-ai-search-and-geo-audit-llmstxt-json-ld-and-citation-score)**, or **[48h Web QA PR Sprint ($99)](https://ko-fi.com/c/78023106f9)**. | [Book on Contra](https://contra.com/kimsang_silalahi_akl5uz44/services) |
 
-- **Serverless Cloud Playwright Actor:** [Apify Store — QA-Anything Playwright Auditor](https://apify.com/kimsangsilalahi/qa-anything-playwright-auditor)
 - **Zero-Install Remote Streamable HTTP MCP URL:** `https://kimsang-agent-suite.vercel.app/api/mcp/qa-anything`
-- **Hosted Cloud REST API (Free / Pro SLA):** [RapidAPI Hub — AI Agent Security Firewall & QA Suite](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite)
+- **Turnkey Multi-Platform AI Content Factory (Private Source Bundle):** [Content OS — 1 Idea → 10 Platforms + 60fps Motion Studio (Rp 500K)](https://kimsang-silalahi.myr.id/catalog/content-os-pabrik-konten-ai-otomatis-1-ide-10-platform-mesin-video-motion-60fps)
 - **Glama Online Inspector:** [glama.ai/mcp/servers/kim40404/qa-anything](https://glama.ai/mcp/servers/kim40404/qa-anything) · **Official Anthropic MCP Registry:** `io.github.kim40404/qa-anything`
-
----
-
-## 48-Hour Done-For-You QA Sprints, Enterprise Pack & Sponsorship
-
-- 🧪 **[48-Hour Autonomous Web QA & Playwright Regression Sprint ($99 Fixed-Scope PR)](https://ko-fi.com/c/78023106f9)** — Get a full adversarial Chromium crawl of your staging/production web app, XSS/accessibility/390px-mobile/HTTP-500 defect audit, SARIF 2.1.0 security report, and a green `@playwright/test` CI suite delivered as a ready-to-merge GitHub Pull Request *(IDR / DANA checkout also at [kimsang-agent-suite.vercel.app/#pro-checkout](https://kimsang-agent-suite.vercel.app/#pro-checkout))*.
-- 📦 **[Enterprise AI Agent Firewall & CI DevSecOps Pack ($19 Instant ZIP)](https://ko-fi.com/s/82815aa626)** · 🔌 **[Custom Website-to-MCP Build ($149)](https://ko-fi.com/kimsangsilalahi/commissions?commissionAlias=e1bbfb4625)**
-- ❤️ **Support Open-Source Development:** [Sponsor on Ko-fi (0% platform fee, PayPal/Card)](https://ko-fi.com/kimsangsilalahi)
-- 👨‍💻 **Author & Remote Roles:** Built by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)).
+- 👨‍💻 **Author:** Built by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [Contra](https://contra.com/kimsang_silalahi_akl5uz44) · [YouTube](https://www.youtube.com/@Kimsang_Silalahi) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)).
 
 ---
 
